@@ -38,3 +38,17 @@ This project is configured for automatic deployment to GitHub Pages using GitHub
 2. Under "Source", select "GitHub Actions"
 3. The workflow will automatically deploy on pushes to the `main` branch
 4. Your site will be published at `https://<your-github-username>.github.io/<repository-name>/`
+
+// Just going to keep track here of these different smells
+// bad variable names
+// bad id names for the buttons
+// wow so many bad variable names, renaming all of them, that is a pain
+// why does there need to be constants for the ids? There doesn't
+// Making object based system
+// weird button naming with 'click me' and 'decrement', renaming to just increment.
+// repeat comments, such as naming what each variable does in a list of similar variables. Such as:
+// ("Get the increment button element from the document", "Get the decrement button element from the document")
+// Confusing comment: "Check if any element is missing, then exit the function", changing to make sense
+// Removed Several redundant comments.
+// Redundant setup and start functions, combined into one start function
+// Collapsed updating the counter element into a single function
